@@ -49,4 +49,4 @@ Pull Request 用于请求审阅并合并修改。
 
 恰当的分支、提交和 Pull Request 说明，可以让
 
-jiaow
+jiaowo
